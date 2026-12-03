@@ -7,9 +7,11 @@ function App() {
   return (
     <div className='text-white min-h-screen w-full'>
       <Header />
-      <Body />
-      <Courses />
-      <Companies />
+      <main>
+        <Body />
+        <Courses />
+        <Companies />
+      </main>
       <Footer />
     </div>
   )
