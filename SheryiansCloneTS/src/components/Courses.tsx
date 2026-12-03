@@ -1,9 +1,10 @@
 import Card from './Card'
 const Courses: React.FC = () => {
   return (
-    <div className='px-16'>
-      <h1 className='Neue text-4xl pt-46 mb-16'>Courses Offered.</h1>
-      <div className='grid grid-cols-4 gap-8'>
+    <section id='courses' className='scroll-mt-36 px-5 sm:px-10 lg:px-16'>
+      <h2 className='Neue mb-4 pt-28 text-4xl sm:pt-46'>Courses Offered.</h2>
+      <p className='mb-10 text-sm text-[#bbb]'>Course information shown here may be outdated. Check the official course catalog for current availability and pricing.</p>
+      <div className='grid grid-cols-1 gap-8 sm:grid-cols-2 xl:grid-cols-4'>
         <Card course="Data Science and Analytics with GenAl" thumbnail="https://ik.imagekit.io/sheryians/courses_gif/undefined-ai-web-thumb-v7_Ois5c2bkq.jpeg" live="LIVE BATCH" language="HINGLISH" discount="Limited Time Discount" discountedprice="₹6999" originalprice="₹12999" discountpercentage="46% OFF" />
 
         <Card course="2.0 Job Ready Al Powered Cohort: Web + DSA + Aptitude" thumbnail="https://ik.imagekit.io/sheryians/Cohort%202.0/cohort-3_ekZjBiRzc-2_76HU4-Mz5z.jpeg?updatedAt=1757741949621" live={true} language="HINGLISH" discount="Early Bird Discount" discountedprice="₹5999" originalprice="₹11999" discountpercentage="50% OFF" />
@@ -20,7 +21,7 @@ const Courses: React.FC = () => {
 
         <Card course="Front End Domination: Create Anything with Code" thumbnail="https://ik.imagekit.io/sheryians/courses_gif/Front-End_Domination__Create_Anything_with_Code-FRONTENDTHUBNAIL_Wf8WqcNJx.jpg" live="LIVE BATCH" language="HINDI" discount="Limited Time Discount" discountedprice="₹3999" originalprice="₹9999" discountpercentage="60% OFF" />
       </div>
-    </div>
+    </section>
   )
 }
 
